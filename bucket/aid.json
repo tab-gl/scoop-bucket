@@ -1,12 +1,12 @@
 {
-  "version": "2.0.0",
+  "version": "2.2.2",
   "description": "Identity CLI for the Ace ID service",
   "homepage": "https://github.com/tab-gl/aid-cli",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/tab-gl/aid-cli/releases/download/v2.0.0/aid-x86_64-pc-windows-msvc.exe",
-      "hash": "d639cab71613cf1964d440038be13e62af36997236042fb64ac792e7b3055abe"
+      "url": "https://dl.ace-base.cc/aid/v2.2.2/aid-x86_64-pc-windows-msvc.exe",
+      "hash": "0992f74c060edcace0dc02c28eecaf183334108e87c2e8edd9a51449d56a0731"
     }
   },
   "bin": [
@@ -21,7 +21,7 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/tab-gl/aid-cli/releases/download/v$version/aid-x86_64-pc-windows-msvc.exe"
+        "url": "https://dl.ace-base.cc/aid/v$version/aid-x86_64-pc-windows-msvc.exe"
       }
     }
   }
